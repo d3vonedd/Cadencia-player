@@ -1,0 +1,6 @@
+{
+  "name": "Cadencia",
+  "description": "Reproductor de música inspirado en Material You con animaciones fluidas, temas dinámicos y gestión de playlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
